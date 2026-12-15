@@ -395,6 +395,12 @@ wheels = [
 ]
 
 [[package]]
+name = "pyomp"
+version = "0.2.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/6a/ef/aa80a309807c92b4c37c352be9ea7869058d3c4561525760cd516d12968d/pyomp-0.2.0.tar.gz", hash = "sha256:2c868d45810d8a5c6f9f4239da826ff3e65a09d92b76470b34da0fed2e33c412", size = 932, upload-time = "2024-07-26T20:45:42.524Z" }
+
+[[package]]
 name = "pyparsing"
 version = "3.3.2"
 source = { registry = "https://pypi.org/simple" }
@@ -484,6 +490,7 @@ dependencies = [
     { name = "numba" },
     { name = "numpy" },
     { name = "psutil" },
+    { name = "pyomp" },
     { name = "scipy" },
     { name = "threadpoolctl" },
 ]
@@ -494,6 +501,7 @@ requires-dist = [
     { name = "numba", specifier = ">=0.64.0" },
     { name = "numpy", specifier = ">=2.4.3" },
     { name = "psutil", specifier = ">=7.2.2" },
+    { name = "pyomp", specifier = ">=0.2.0" },
     { name = "scipy", specifier = ">=1.17.1" },
     { name = "threadpoolctl", specifier = ">=3.6.0" },
 ]
